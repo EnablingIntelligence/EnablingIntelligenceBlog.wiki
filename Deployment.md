@@ -1,0 +1,1 @@
+In order to deploy the page, you need to run the cd-pipeline on the main branch. This pipeline can only be triggered manually. 
